@@ -1,3 +1,4 @@
+import os
 import paho.mqtt.client as mqtt 
 import board
 import busio
@@ -10,8 +11,8 @@ from datetime import datetime
 csv_filename = "tracking.csv"
 
 MQTT_ADDRESS = '13.49.80.175'
-MQTT_USER = 'labtelkom'
-MQTT_PASSWORD = 'tsushima101'
+MQTT_USER = os.environ['MQTT_USER']
+MQTT_PASSWORD = os.environ['MQTT_PASSWORD']
 
 # Inisialisasi koneksi SPI
 spi = busio.SPI(board.SCLK, MOSI=board.MOSI, MISO=board.MISO)

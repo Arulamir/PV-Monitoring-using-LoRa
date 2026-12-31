@@ -97,6 +97,10 @@ Each received data packet is stored using an SQL INSERT operation.
 - MySQL Server installed
 - Access to MQTT broker
 
+### Environment variables
+- Gateway: `MQTT_USER`, `MQTT_PASSWORD`
+- Server: `MQTT_USER`, `MQTT_PASSWORD`, `DB_USER`, `DB_PASSWORD`
+
 ---
 
 ## Project Objective

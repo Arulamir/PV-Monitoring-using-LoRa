@@ -1,10 +1,11 @@
+import os
 import paho.mqtt.client as mqtt
 import mysql.connector
 import time
 
 MQTT_ADDRESS = '13.49.80.175'
-MQTT_USER = 'labtelkom'
-MQTT_PASSWORD = 'tsushima101'  
+MQTT_USER = os.environ['MQTT_USER']
+MQTT_PASSWORD = os.environ['MQTT_PASSWORD']  
 # MQTT_arusDC_topic = 'arusDC'
 MQTT_teganganDC_topic = 'teganganDC'
 MQTT_arusAC_topic = 'arusAC'
@@ -13,8 +14,8 @@ MQTT_suhu = 'suhu'
 
 
 DB_HOST = 'labtelkom'
-DB_USER = 'labtelkom'
-DB_PASSWORD = 'tsushima101'
+DB_USER = os.environ['DB_USER']
+DB_PASSWORD = os.environ['DB_PASSWORD']
 DB_DATABASE = 'db_lora'
 
 tegdc = 0.0
